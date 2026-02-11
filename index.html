@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>QB Metrics Table</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css">
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 16px; }
+    h1 { font-size: 20px; margin-bottom: 12px; }
+    .table-wrap { overflow-x: auto; }
+    table.dataTable thead th { white-space: nowrap; }
+  </style>
+</head>
+
+<body>
+
+<h1>QB Metrics (Sortable)</h1>
+
+<div class="table-wrap">
+<table id="qb" class="display" style="width:100%">
+  <thead>
+    <tr>
+      <th>Player</th>
+      <th>Rank</th>
+      <th>Score</th>
+      <th>Wins</th>
+      <th>Wins Normalized</th>
+      <th>EPA Per Play</th>
+      <th>EPA/PP Normalized</th>
+      <th>Completion %</th>
+      <th>Comp % Normalized</th>
+      <th>CAY/PA</th>
+      <th>CAY/PA Normalized</th>
+      <th>Passer Rating</th>
+      <th>PR Normalized</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Drake Maye</td><td>1</td><td>9.968809953</td><td>14</td><td>7.567567568</td><td>0.26</td><td>15.6626506</td><td>72</td><td>5.28440367</td><td>5.4</td><td>6.801007557</td><td>113.5</td><td>5.682387103</td></tr>
+    <tr><td>Jordan Love</td><td>2</td><td>8.860149721</td><td>9</td><td>4.864864865</td><td>0.24</td><td>14.45783133</td><td>66.3</td><td>4.866055046</td><td>4.3</td><td>5.415617128</td><td>101.2</td><td>5.066586563</td></tr>
+    <tr><td>Matthew Stafford</td><td>3</td><td>7.432884043</td><td>12</td><td>6.486486486</td><td>0.17</td><td>10.24096386</td><td>65</td><td>4.770642202</td><td>4.8</td><td>6.04534005</td><td>109.2</td><td>5.467107239</td></tr>
+    <tr><td>Josh Allen</td><td>4</td><td>7.114610143</td><td>12</td><td>6.486486486</td><td>0.17</td><td>10.24096386</td><td>69.3</td><td>5.086238532</td><td>3.7</td><td>4.659949622</td><td>102.2</td><td>5.116651647</td></tr>
+    <tr><td>Patrick Mahomes</td><td>5</td><td>6.457062947</td><td>6</td><td>3.243243243</td><td>0.16</td><td>9.638554217</td><td>62.7</td><td>4.601834862</td><td>3.4</td><td>4.282115869</td><td>89.6</td><td>4.485831581</td></tr>
+    <tr><td>Dak Prescott</td><td>6</td><td>6.371138801</td><td>7</td><td>3.783783784</td><td>0.14</td><td>8.43373494</td><td>67.3</td><td>4.939449541</td><td>4.2</td><td>5.289672544</td><td>99.5</td><td>4.981475919</td></tr>
+    <tr><td>Jared Goff</td><td>7</td><td>6.308076405</td><td>9</td><td>4.864864865</td><td>0.14</td><td>8.43373494</td><td>68</td><td>4.990825688</td><td>3.7</td><td>4.659949622</td><td>105.5</td><td>5.281866426</td></tr>
+    <tr><td>C.J. Stroud</td><td>8</td><td>5.565185124</td><td>9</td><td>4.864864865</td><td>0.11</td><td>6.626506024</td><td>64.5</td><td>4.733944954</td><td>4</td><td>5.037783375</td><td>92.9</td><td>4.65104636</td></tr>
+    <tr><td>Sam Darnold</td><td>9</td><td>5.548294546</td><td>14</td><td>7.567567568</td><td>0.09</td><td>5.421686747</td><td>67.7</td><td>4.968807339</td><td>4.8</td><td>6.04534005</td><td>99.1</td><td>4.961449885</td></tr>
+    <tr><td>Trevor Lawrence</td><td>10</td><td>5.19198141</td><td>13</td><td>7.027027027</td><td>0.09</td><td>5.421686747</td><td>60.9</td><td>4.469724771</td><td>4.2</td><td>5.289672544</td><td>91</td><td>4.5559227</td></tr>
+
+    <tr><td>Joe Flacco</td><td></td><td>4.899961038</td><td>1</td><td>0.540540541</td><td>0.10</td><td>6.024096386</td><td>61.7</td><td>4.528440367</td><td>3.5</td><td>4.408060453</td><td>91</td><td>4.5559227</td></tr>
+    <tr><td>Bo Nix</td><td></td><td>4.861851105</td><td>14</td><td>7.567567568</td><td>0.09</td><td>5.421686747</td><td>63.4</td><td>4.653211009</td><td>3</td><td>3.778337531</td><td>87.8</td><td>4.395714429</td></tr>
+    <tr><td>Jalen Hurts</td><td></td><td>4.782282311</td><td>11</td><td>5.945945946</td><td>0.07</td><td>4.21686747</td><td>64.8</td><td>4.755963303</td><td>4.3</td><td>5.415617128</td><td>98.5</td><td>4.931410834</td></tr>
+    <tr><td>Caleb Williams</td><td></td><td>4.45296214</td><td>11</td><td>5.945945946</td><td>0.07</td><td>4.21686747</td><td>58.1</td><td>4.264220183</td><td>3.7</td><td>4.659949622</td><td>90.1</td><td>4.510864123</td></tr>
+    <tr><td>Baker Mayfield</td><td></td><td>3.838438623</td><td>8</td><td>4.324324324</td><td>0.05</td><td>3.012048193</td><td>63</td><td>4.623853211</td><td>3.3</td><td>4.156171285</td><td>90.6</td><td>4.535896666</td></tr>
+    <tr><td>Justin Herbert</td><td></td><td>3.725426053</td><td>11</td><td>5.945945946</td><td>0.03</td><td>1.807228916</td><td>66.4</td><td>4.873394495</td><td>4</td><td>5.037783375</td><td>94.1</td><td>4.711124462</td></tr>
+    <tr><td>Aaron Rodgers</td><td></td><td>2.946886159</td><td>10</td><td>5.405405405</td><td>0.02</td><td>1.204819277</td><td>65.7</td><td>4.822018349</td><td>2.4</td><td>3.022670025</td><td>94.8</td><td>4.746170021</td></tr>
+    <tr><td>Jacoby Brissett</td><td></td><td>2.615787429</td><td>1</td><td>0.540540541</td><td>0.00</td><td>0</td><td>64.9</td><td>4.763302752</td><td>3.7</td><td>4.659949622</td><td>94.1</td><td>4.711124462</td></tr>
+    <tr><td>Bryce Young</td><td></td><td>1.842544603</td><td>8</td><td>4.324324324</td><td>-0.03</td><td>-1.807228916</td><td>63.6</td><td>4.667889908</td><td>3.1</td><td>3.904282116</td><td>87.8</td><td>4.395714429</td></tr>
+    <tr><td>Geno Smith</td><td></td><td>-0.99293262</td><td>2</td><td>1.081081081</td><td>-0.14</td><td>-8.43373494</td><td>67.4</td><td>4.946788991</td><td>2.9</td><td>3.652392947</td><td>84.7</td><td>4.240512666</td></tr>
+    <tr><td>Cam Ward</td><td></td><td>-1.791399935</td><td>3</td><td>1.621621622</td><td>-0.17</td><td>-10.24096386</td><td>59.8</td><td>4.388990826</td><td>3</td><td>3.778337531</td><td>80.2</td><td>4.015219786</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- DataTables JS -->
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    $('#qb').DataTable({
+      pageLength: 25,
+      order: [[2, 'desc']],   // default sort by Score
+      scrollX: true
+    });
+  });
+</script>
+
+</body>
+</html>
